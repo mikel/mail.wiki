@@ -1,4 +1,4 @@
-Google and Amazon doesn't support STARTTLS, instead the connection have to start with TLS from the beginning, for which there's a new (https://github.com/mikel/mail/pull/222) option. 
+Amazon doesn't support STARTTLS, instead the connection have to start with TLS from the beginning, for which there's a new (https://github.com/mikel/mail/pull/222) option: ```:tls => true``` 
 
 ```
 Mail.defaults do
