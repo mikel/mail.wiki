@@ -1,4 +1,4 @@
-`
+```
 Mail.defaults do
   delivery_method :smtp, { 
     :address => 'smtp.gmail.com',
@@ -9,4 +9,4 @@ Mail.defaults do
     :enable_starttls_auto => true
   }
 end
-`
+```
