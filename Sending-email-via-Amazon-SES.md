@@ -1,4 +1,3 @@
-
 ```
 Mail.defaults do
   delivery_method :smtp, { 
@@ -12,3 +11,5 @@ Mail.defaults do
   }
 end
 ```
+
+If `:enable_starttls_auto` does not work as expected, try using `:tls` instead on port 465. Amazon SES supports ports 25, 465, and 587.
