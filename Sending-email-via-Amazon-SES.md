@@ -2,13 +2,13 @@
 Mail.defaults do
   delivery_method :smtp, { 
     :address => 'email-smtp.us-east-1.amazonaws.com',
-    :port => '587',
+    :port => 465,
     :user_name => ENV['AWS_SMTP_USER'],
     :password => ENV['AWS_SMTP_PASSWORD'],
     :authentication => :plain,
-    :enable_starttls_auto => true
+    :tls => true
   }
 end
 ```
 
-If `:enable_starttls_auto` does not work as expected, try using `:tls` instead on port 465. Amazon SES supports ports 25, 465, and 587.
+If `:tls` does not work as expected, try using `:enable_starttls_auto` instead on port 587. Amazon SES supports ports 25, 465, and 587.
