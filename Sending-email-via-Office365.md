@@ -1,6 +1,6 @@
 When sending an email using office365 smtp the `user_name` needs to be the same as the value used in the `from` of the email. Otherwise you will get: `Client does not have permissions to send as this sender`
 
-```
+```ruby
 Mail.defaults do
   delivery_method :smtp, { 
     address: 'smtp.office365.com',
