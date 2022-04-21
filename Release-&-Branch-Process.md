@@ -1,0 +1,1 @@
+Each time we release a new version of mail, we follow this release process to ensure that developers can track the changes in the change log and we can support branches into the future.
